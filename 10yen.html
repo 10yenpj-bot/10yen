@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10円のキセキ｜人生激変プロジェクト</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'BIZ UDPGothic', sans-serif; background-color: #f8f9fa; color: #333; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px 0; }
+        .container { background: white; padding: 2.5rem 1.5rem; border-radius: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); width: 90%; max-width: 450px; text-align: center; border: 1px solid #eee; }
+        
+        h1 { font-size: 1.8rem; color: #1a1a1a; margin-bottom: 0.5rem; }
+        
+        /* SNSリンクエリア */
+        .sns-area { margin-bottom: 1.5rem; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+        .sns-link { display: inline-flex; align-items: center; background: #000; color: white; padding: 8px 18px; border-radius: 50px; text-decoration: none; font-size: 0.8rem; font-weight: bold; transition: 0.3s; }
+        .sns-share { background: #1da1f2; } /* シェアボタンは青色 */
+        .sns-link:hover { opacity: 0.8; transform: scale(1.05); }
+
+        .subtitle { font-size: 0.9rem; color: #666; line-height: 1.6; margin-bottom: 2rem; background: #fff4f4; padding: 15px; border-radius: 15px; border-left: 5px solid #ff4757; text-align: left; }
+        
+        .total-section { background: #1a1a1a; color: white; padding: 2.5rem 1.5rem; border-radius: 20px; margin-bottom: 2rem; }
+        .total-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.7; }
+        .total-amount { font-size: 3.5rem; font-weight: 900; display: block; margin: 10px 0; color: #f1c40f; }
+        .unit { font-size: 1.2rem; margin-left: 5px; }
+        
+        .button-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .btn { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 18px 10px; border-radius: 20px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .btn:hover { transform: scale(1.05); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        
+        .btn-10 { background: #f29df5; color: #2f3542; }
+        .btn-100 { background: #ff4757; color: white; }
+        .btn-1000 { background: #2f3542; color: white; }
+        .btn-10000 { background: #f1c40f; color: #1a1a1a; }
+
+        .disclaimer { font-size: 0.7rem; color: #999; margin-top: 2.5rem; text-align: left; border-top: 1px solid #eee; padding-top: 15px; line-height: 1.5; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>10円のキセキ。</h1>
+    
+    <div class="sns-area">
+        <a href="https://x.com/10yenpj" target="_blank" class="sns-link">𝕏 経過を追う</a>
+        
+        <a href="https://twitter.com/intent/tweet?text=10円の積み重ねで人生は変わるか？&url=https://10yenpj.github.io/dream/" 
+           target="_blank" class="sns-link sns-share">𝕏 で広める</a>
+    </div>
+    
+    <div class="subtitle">
+        <strong>「10円の積み重ねで、人生はどこまで変わるか？」</strong><br>
+        子供の頃考えたことはないでしょうか？みんなから10円貰えるといつかすごい大金になるのでは、と。使い道はまだ決めていません。うまい棒を買うか、家を買うか。すべては集まった金額次第。
+    </div>
+    
+    <div class="total-section">
+        <span class="total-label">Current Life Balance</span>
+        <span id="amount-display" class="total-amount">0<span class="unit">円</span></span>
+    </div>
+
+    <div class="button-grid">
+        <a href="https://qr.paypay.ne.jp/p2p01_Xo77Yg41ieNSFcxy" target="_blank" class="btn btn-10">
+            <span style="font-size:1.3rem; color: #CD7F32;">10円</span>
+            <span style="font-size:0.7rem">面白がってみる</span>
+        </a>
+        <a href="https://qr.paypay.ne.jp/p2p01_Xo77Yg41ieNSFcxy" target="_blank" class="btn btn-100">
+            <span style="font-size:1.3rem;">100円</span>
+            <span style="font-size:0.7rem">ちょっと応援</span>
+        </a>
+        <a href="https://qr.paypay.ne.jp/p2p01_Xo77Yg41ieNSFcxy" target="_blank" class="btn btn-1000">
+            <span style="font-size:1.3rem; color: #D4AF37;">1,000円</span>
+            <span style="font-size:0.7rem">期待を込めて</span>
+        </a>
+        <a href="https://qr.paypay.ne.jp/p2p01_Xo77Yg41ieNSFcxy" target="_blank" class="btn btn-10000">
+            <span style="font-size:1.3rem; background: linear-gradient(45deg, #FFD700, #FF0080); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight:900;">10,000円</span>
+            <span style="font-size:0.7rem">伝説の目撃者</span>
+        </a>
+    </div>
+
+    <div class="disclaimer">
+        <strong>【ご案内】</strong><br>
+        ・いただいた応援（ギフト）の使い道は、その時の金額や管理人の直感（生活費・夢・贅沢等）で決まります。<br>
+        ・返金やリターンはありませんが、感謝の気持ちはSNS等で全力で発信します！
+    </div>
+</div>
+
+<script>
+    const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vR6X_NdbOWvyFh49OJJEwn2W8eCruKHwT3c2m5jaKmWEibjULOAf0WNo1CI7HPCEZt7QW-KSlFI0P7B/pub?gid=0&single=true&output=csv';
+
+    async function updateAmount() {
+        // --- テスト用：ここから ---
+        // まだサーバーに上げていない時は、下の1行があるだけで「100円」と表示されるよ！
+        document.getElementById('amount-display').innerHTML = `100<span class="unit">円</span>`;
+        // --- テスト用：ここまで ---
+
+        try {
+            const response = await fetch(CSV_URL + '&cache=' + new Date().getTime());
+            const data = await response.text();
+            const rows = data.split('\n');
+            const firstCell = rows[0].split(',')[0];
+            const amount = parseInt(firstCell.replace(/[^0-9]/g, '')) || 0;
+            
+            // 読み込みに成功したら、こっちの数字（スプレッドシートの数字）で上書きされるよ
+            document.getElementById('amount-display').innerHTML = `${amount.toLocaleString()}<span class="unit">円</span>`;
+        } catch (error) {
+            console.log("まだ読み込み制限がかかっているみたいだけど、テスト表示は出てるはずだよ！");
+        }
+    }
+
+    updateAmount();
+    setInterval(updateAmount, 10000); 
+</script>
+
+</body>
+</html>
